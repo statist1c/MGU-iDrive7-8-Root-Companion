@@ -1,4 +1,27 @@
-# v0.9.1 — Pre-release
+## v0.9.2 — Pre-release
+
+> **WARNING: THIS APP IS UNTESTED ON A REAL BMW HEAD UNIT. USE AT YOUR OWN RISK. EMULATOR AND OFFLINE CHECKS DO NOT CONFIRM REAL-VEHICLE OPERATION.**
+
+### Changes
+- Updated the original backend to upstream commit b81ee6b, incorporating three upstream commits.
+- Flashing now stops if the head unit repeatedly refuses programming mode after the retry window, before attempting SecurityAccess.
+- Added the original author's regression tests for programming-session refusal and successful entry.
+- Updated in-app guidance to recommend a full, verified restorable E-Sys coding backup (CAFD/NCD), with a warning that BimmerCode restores can be incomplete.
+- Added upstream warnings about possible audio-coding faults and ISTA microphone calibration after flashing. Reflashing is not the remedy for these faults.
+- Retained USB-C Ethernet, experimental Wi-Fi ENET, GitHub update checks, themes and the existing icon.
+- Version 0.9.2, version code 9; same package and signing identity.
+
+### Validation and limitations
+- Four upstream programming-session tests, two preflight tests and all 14 Android coordinator tests passed without vehicle traffic.
+- Android build, lint, APK signature and native alignment checks passed.
+- Upstream desktop GUI tests could not run because the local Python environment lacks Tkinter.
+- No physical phone, adapter or real BMW head unit was tested for this update.
+
+### Credits
+Full credit for the original rooting work goes to [cauliflowermossgrape](https://github.com/cauliflowermossgrape/idrive7-8-ssh-root). This app is an Android adaptation of that work. The upstream snapshot and original license are preserved.
+
+
+# v0.9.1 РІР‚вЂќ Pre-release
 
 - Included GPLv3, upstream credits and dependency license notices inside the APK.
 - Added source fingerprints and matching source release packaging.
@@ -7,7 +30,7 @@
 
 No real BMW head unit testing is claimed.
 
-# v0.9.0 — Pre-release
+# v0.9.0 РІР‚вЂќ Pre-release
 
 - Added GitHub app updater matching MGU Store Installer: automatic daily checks, manual Check now, optional previews, update notifications and release-note review.
 - Downloads and Android installation require user action. APK size/hash, app package, version and signing certificate must match.

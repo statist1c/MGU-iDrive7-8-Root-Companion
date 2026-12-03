@@ -1,6 +1,6 @@
-# ⚠️ WARNING: THIS APP IS UNTESTED ON A REAL BMW HEAD UNIT
+# РІС™В РїС‘РЏ WARNING: THIS APP IS UNTESTED ON A REAL BMW HEAD UNIT
 
-**EXPERIMENTAL PRE-RELEASE — USE AT YOUR OWN RISK. EMULATOR CHECKS DO NOT CONFIRM THAT ROOTING WORKS ON A REAL VEHICLE.**
+**EXPERIMENTAL PRE-RELEASE РІР‚вЂќ USE AT YOUR OWN RISK. EMULATOR CHECKS DO NOT CONFIRM THAT ROOTING WORKS ON A REAL VEHICLE.**
 
 # MGU iDrive7-8 Root Companion
 
@@ -8,9 +8,17 @@
 
 An experimental, self-contained **Android version of [idrive7-8-ssh-root](https://github.com/cauliflowermossgrape/idrive7-8-ssh-root)** for BMW MGU iDrive 7/8 head units over USB Ethernet or experimental Wi-Fi ENET.
 
-**v0.9.1 pre-release — local build**
+**v0.9.1 pre-release РІР‚вЂќ local build**
 
-New: Settings → App updates, with daily/manual GitHub checks, optional previews and user-confirmed downloads/installation. See [APP-UPDATES.md](APP-UPDATES.md). The v0.9.0 APK and matching source are available from GitHub Releases.
+New: Settings РІвЂ вЂ™ App updates, with daily/manual GitHub checks, optional previews and user-confirmed downloads/installation. See [APP-UPDATES.md](APP-UPDATES.md). The v0.9.0 APK and matching source are available from GitHub Releases.
+
+## Upstream update вЂ” 3 December 2026
+
+Integrated upstream commit [`b81ee6b`](https://github.com/cauliflowermossgrape/idrive7-8-ssh-root/commit/b81ee6b768a77aab754900560a71657ad9724fcd). Flashing now stops if programming mode remains refused after the retry window, before SecurityAccess. The upstream snapshot and its regression tests are preserved unchanged.
+
+Upstream now recommends a full **E-Sys CAFD/NCD backup** and warns against relying on BimmerCode for a complete restore. It also documents possible Bowers & Wilkins/surround-audio coding faults after flashing and the need for appropriate coding or ISTA calibration. See the [original guidance](vendor/upstream/README.md#bowers--wilkins--surround-sound-and-audio-faults-issue-73). Do not reflash to fix reset settings or audio faults.
+
+Included in the v0.9.2 pre-release build. Earlier published APKs remain unchanged. **UNTESTED ON A REAL BMW HEAD UNIT.**
 
 ## Full credits
 
@@ -29,9 +37,9 @@ This project is an Android adaptation of the author's work, adding a phone inter
 - **Wi-Fi ENET (experimental):** VXSCAN ENET Wi-Fi/USB profile, including the user-reported MHD ENET_4472 address range; selected-network routing and optional SSH override.
 - Runs entirely on the phone: **no PC or Termux required at runtime**.
 
-<img src="docs/images/light.png" alt="Light appearance — emulator preview" width="260" /> <img src="docs/images/dark.png" alt="Dark appearance — emulator preview" width="260" />
+<img src="docs/images/light.png" alt="Light appearance РІР‚вЂќ emulator preview" width="260" /> <img src="docs/images/dark.png" alt="Dark appearance РІР‚вЂќ emulator preview" width="260" />
 
-<img src="docs/images/updates-v0.9.0-light.png" alt="App update settings in Light mode — emulator preview" width="260" /> <img src="docs/images/updates-v0.9.0-dark.png" alt="App update settings in Dark mode — emulator preview" width="260" />
+<img src="docs/images/updates-v0.9.0-light.png" alt="App update settings in Light mode РІР‚вЂќ emulator preview" width="260" /> <img src="docs/images/updates-v0.9.0-dark.png" alt="App update settings in Dark mode РІР‚вЂќ emulator preview" width="260" />
 
 ## Requirements
 

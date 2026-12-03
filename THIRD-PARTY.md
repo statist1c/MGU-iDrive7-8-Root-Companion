@@ -10,7 +10,7 @@ supplied assets goes to cauliflowermossgrape/idrive7-8-ssh-root.
 
 | Component | Version / scope | Retained notice location |
 |---|---|---|
-| Original MGU backend | commit 6d4928e6dca9812e7882318afdd7cba9840c2d62; unchanged | vendor/upstream/LICENSE; licenses/UPSTREAM-UNLICENSE.txt |
+| Original MGU backend | commit b81ee6b768a77aab754900560a71657ad9724fcd; unchanged | vendor/upstream/LICENSE; licenses/UPSTREAM-UNLICENSE.txt |
 | Chaquopy | 17.2.0; MIT | licenses/chaquopy-17.2.0/LICENSE.txt |
 | CPython for Android | 3.13.16, Chaquopy target 3.13.16-0; PSF and incorporated licenses | licenses/python-3.13.16/LICENSE; THIRD-PARTY-LICENSES.rst in that directory |
 | OpenSSL | 3.5.9, identified in libcrypto_python.so; Apache-2.0 | licenses/openssl-3.5.9/LICENSE.txt |
@@ -25,9 +25,9 @@ supplied assets goes to cauliflowermossgrape/idrive7-8-ssh-root.
 | pyelftools | 0.26; public-domain/BSD material per included notice | licenses/android-python/java/_vendor/pyelftools-0.26.dist-info/LICENSE.txt |
 | JSch fork | 2.28.8; BSD-style, JZlib and jBCrypt notices | licenses/jsch-2.28.8/ |
 | Bouncy Castle bcprov-jdk18on | 1.87; permissive Bouncy Castle license | licenses/bcprov-jdk18on-1.87/ |
-| MGU Store Installer updater | adapted from the user’s GPLv3 project | licenses/MGU-Store-Installer-GPL-3.0.txt |
+| MGU Store Installer updater | adapted from the userвЂ™s GPLv3 project | licenses/MGU-Store-Installer-GPL-3.0.txt |
 
-License texts were taken from the actual APK’s nested Python archives, the exact
+License texts were taken from the actual APKвЂ™s nested Python archives, the exact
 Maven JARs used for the build, or version-pinned upstream sources. See
 licenses/NOTICE-SOURCES.json, licenses/cryptography-rust/CARGO-NOTICE-SOURCES.json
 and licenses/setuptools-68.2.2-vendored/NOTICE-SOURCES.json for provenance. The
@@ -36,7 +36,7 @@ The CPython history/license document includes notices for incorporated standard
 library code; its list also covers components that may be absent from Android.
 Rust notices are a superset, not an assertion that all48 crates are linked.
 
-The Python runtime is supplied by Chaquopy’s Android build, including its Android
+The Python runtime is supplied by ChaquopyвЂ™s Android build, including its Android
 adaptations. This project does not apply additional changes to Python, OpenSSL,
 SQLite, JSch or Bouncy Castle. It embeds their binary distributions.
 
@@ -52,7 +52,7 @@ an independent legal audit.
 
 ## Source locations
 
-- Backend: https://github.com/cauliflowermossgrape/idrive7-8-ssh-root/tree/6d4928e6dca9812e7882318afdd7cba9840c2d62
+- Backend: https://github.com/cauliflowermossgrape/idrive7-8-ssh-root/tree/b81ee6b768a77aab754900560a71657ad9724fcd
 - Chaquopy: https://github.com/chaquo/chaquopy/tree/17.2.0 ; Android build scripts under target/.
 - CPython: https://github.com/python/cpython/tree/v3.13.16
 - OpenSSL: https://github.com/openssl/openssl/tree/openssl-3.5.9
@@ -72,4 +72,4 @@ The original tab/card design was inspired by mhmm-ok/BMW-SUPRA-IDrive5-6-Android
 No code, images or installer payloads from that reference are distributed.
 The selected shield artwork was generated for this project. Its BMW name/roundel
 are third-party marks excluded from the software-license grant. No BMW endorsement
-or permission is claimed. The logo remains unchanged pending the user’s decision.
+or permission is claimed. The logo remains unchanged pending the userвЂ™s decision.
