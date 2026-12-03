@@ -23,6 +23,7 @@ public final class RuntimeSmokeTest extends Instrumentation {
     @Override public void onStart() {
         Bundle result=new Bundle();
         try {
+            if(options!=null && "true".equals(options.getString("encoding"))) { EncodingChecks.run(this); result.putString("stream","PASS: light/dark header gear, clean No adapter status and Settings navigation. No vehicle traffic.\n"); finish(-1,result); return; }
             if(options!=null && "true".equals(options.getString("design"))) {
                 DesignChecks.run(this);
                 result.putString("stream","PASS: all four tabs, input retention, safety dialog and blocked empty authorization. No vehicle traffic.\n");

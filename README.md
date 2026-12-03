@@ -18,7 +18,7 @@ Integrated upstream commit [`b81ee6b`](https://github.com/cauliflowermossgrape/i
 
 Upstream now recommends a full **E-Sys CAFD/NCD backup** and warns against relying on BimmerCode for a complete restore. It also documents possible Bowers & Wilkins/surround-audio coding faults after flashing and the need for appropriate coding or ISTA calibration. See the [original guidance](vendor/upstream/README.md#bowers--wilkins--surround-sound-and-audio-faults-issue-73). Do not reflash to fix reset settings or audio faults.
 
-Included in the v0.9.2 pre-release build. Earlier published APKs remain unchanged. **UNTESTED ON A REAL BMW HEAD UNIT.**
+Included since v0.9.2. Earlier published APKs remain unchanged. **UNTESTED ON A REAL BMW HEAD UNIT.**
 
 ## Full credits
 

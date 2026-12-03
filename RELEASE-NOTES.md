@@ -1,3 +1,16 @@
+## v0.9.3
+
+> **WARNING: UNTESTED ON A REAL BMW HEAD UNIT.**
+
+- Fixed the broken settings icon by replacing its text glyph with a drawn gear.
+- Fixed garbled symbols in the main screen, including the No adapter message, status indicators, arrows and separators.
+- Used Java Unicode escapes for display symbols to prevent the same encoding corruption.
+- Removed the pre-release label from the in-app About text.
+- Retained upstream safety fixes, USB Ethernet and experimental Wi-Fi ENET support.
+- Version 0.9.3, version code 10; same package and signing identity.
+
+Full credit for the original rooting work goes to [cauliflowermossgrape](https://github.com/cauliflowermossgrape/idrive7-8-ssh-root). This app is an Android adaptation of that work.
+
 ## v0.9.2 — Pre-release
 
 > **WARNING: THIS APP IS UNTESTED ON A REAL BMW HEAD UNIT. USE AT YOUR OWN RISK. EMULATOR AND OFFLINE CHECKS DO NOT CONFIRM REAL-VEHICLE OPERATION.**
