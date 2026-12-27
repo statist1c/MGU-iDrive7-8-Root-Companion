@@ -1,3 +1,20 @@
+## v0.9.4
+
+> **WARNING: UNTESTED ON A REAL BMW HEAD UNIT. USE AT YOUR OWN RISK.**
+
+- Updated the bundled original source to upstream v1.4.1, commit 25ec75a.
+- Included upstream fixes for Windows ENET broadcast address handling and clearer discovery-failure diagnostics, with the original regression tests.
+- Preserved the upstream desktop window-sizing fix in the source snapshot; Android continues to use its own interface.
+- Android still uses the selected USB Ethernet or experimental Wi-Fi network and an explicit diagnostic gateway. This update does not introduce Android automatic gateway discovery or prove new adapter compatibility.
+- Retained the fixed settings gear and clean main-screen status symbols.
+- Version 0.9.4, version code 11; same package and signing identity.
+
+Full credit for the original rooting work goes to [cauliflowermossgrape](https://github.com/cauliflowermossgrape/idrive7-8-ssh-root). This app is an Android adaptation of that work. The upstream snapshot and original license are preserved.
+
+### Validation
+- 28 relevant offline tests passed. Android build, lint, signature and 16 KB alignment checks passed.
+- No new physical-device or vehicle testing was performed.
+
 ## v0.9.3
 
 > **WARNING: UNTESTED ON A REAL BMW HEAD UNIT.**

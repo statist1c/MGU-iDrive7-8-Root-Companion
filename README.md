@@ -1,6 +1,6 @@
-# РІС™В РїС‘РЏ WARNING: THIS APP IS UNTESTED ON A REAL BMW HEAD UNIT
+# WARNING: THIS APP IS UNTESTED ON A REAL BMW HEAD UNIT
 
-**EXPERIMENTAL PRE-RELEASE РІР‚вЂќ USE AT YOUR OWN RISK. EMULATOR CHECKS DO NOT CONFIRM THAT ROOTING WORKS ON A REAL VEHICLE.**
+**EXPERIMENTAL SOFTWARE - USE AT YOUR OWN RISK. EMULATOR CHECKS DO NOT CONFIRM THAT ROOTING WORKS ON A REAL VEHICLE.**
 
 # MGU iDrive7-8 Root Companion
 
@@ -8,7 +8,7 @@
 
 An experimental, self-contained **Android version of [idrive7-8-ssh-root](https://github.com/cauliflowermossgrape/idrive7-8-ssh-root)** for BMW MGU iDrive 7/8 head units over USB Ethernet or experimental Wi-Fi ENET.
 
-**v0.9.1 pre-release РІР‚вЂќ local build**
+**v0.9.4 - release upload pending**
 
 New: Settings РІвЂ вЂ™ App updates, with daily/manual GitHub checks, optional previews and user-confirmed downloads/installation. See [APP-UPDATES.md](APP-UPDATES.md). The v0.9.0 APK and matching source are available from GitHub Releases.
 
@@ -19,6 +19,10 @@ Integrated upstream commit [`b81ee6b`](https://github.com/cauliflowermossgrape/i
 Upstream now recommends a full **E-Sys CAFD/NCD backup** and warns against relying on BimmerCode for a complete restore. It also documents possible Bowers & Wilkins/surround-audio coding faults after flashing and the need for appropriate coding or ISTA calibration. See the [original guidance](vendor/upstream/README.md#bowers--wilkins--surround-sound-and-audio-faults-issue-73). Do not reflash to fix reset settings or audio faults.
 
 Included since v0.9.2. Earlier published APKs remain unchanged. **UNTESTED ON A REAL BMW HEAD UNIT.**
+
+## Upstream update - v0.9.4
+
+Updated the preserved original source to [`25ec75a`](https://github.com/cauliflowermossgrape/idrive7-8-ssh-root/commit/25ec75ac59e1ca07b81ee07f5030afb26c8bb887) (upstream v1.4.1). This fixes Windows adapter broadcast address handling and adds discovery failure diagnostics. The desktop GUI sizing fix is retained in the vendor snapshot. Android uses its own UI, selected-network routing and an explicit gateway; this update does not add automatic gateway discovery to the Android app.
 
 ## Full credits
 

@@ -10,7 +10,7 @@ supplied assets goes to cauliflowermossgrape/idrive7-8-ssh-root.
 
 | Component | Version / scope | Retained notice location |
 |---|---|---|
-| Original MGU backend | commit b81ee6b768a77aab754900560a71657ad9724fcd; unchanged | vendor/upstream/LICENSE; licenses/UPSTREAM-UNLICENSE.txt |
+| Original MGU backend | commit 25ec75ac59e1ca07b81ee07f5030afb26c8bb887; unchanged | vendor/upstream/LICENSE; licenses/UPSTREAM-UNLICENSE.txt |
 | Chaquopy | 17.2.0; MIT | licenses/chaquopy-17.2.0/LICENSE.txt |
 | CPython for Android | 3.13.16, Chaquopy target 3.13.16-0; PSF and incorporated licenses | licenses/python-3.13.16/LICENSE; THIRD-PARTY-LICENSES.rst in that directory |
 | OpenSSL | 3.5.9, identified in libcrypto_python.so; Apache-2.0 | licenses/openssl-3.5.9/LICENSE.txt |
@@ -52,7 +52,7 @@ an independent legal audit.
 
 ## Source locations
 
-- Backend: https://github.com/cauliflowermossgrape/idrive7-8-ssh-root/tree/b81ee6b768a77aab754900560a71657ad9724fcd
+- Backend: https://github.com/cauliflowermossgrape/idrive7-8-ssh-root/tree/25ec75ac59e1ca07b81ee07f5030afb26c8bb887
 - Chaquopy: https://github.com/chaquo/chaquopy/tree/17.2.0 ; Android build scripts under target/.
 - CPython: https://github.com/python/cpython/tree/v3.13.16
 - OpenSSL: https://github.com/openssl/openssl/tree/openssl-3.5.9

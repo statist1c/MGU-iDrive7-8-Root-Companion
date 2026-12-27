@@ -1,3 +1,5 @@
+Current version: [v0.9.4 validation](VALIDATION-v0.9.4.md).
+
 Current version: [v0.9.3 validation](VALIDATION-v0.9.3.md).
 
 Current version: [v0.9.2 validation](VALIDATION-v0.9.2.md).
